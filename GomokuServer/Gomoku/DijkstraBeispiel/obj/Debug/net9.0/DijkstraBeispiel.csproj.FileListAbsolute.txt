@@ -1,0 +1,14 @@
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\bin\Debug\net9.0\DijkstraBeispiel.exe
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\bin\Debug\net9.0\DijkstraBeispiel.deps.json
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\bin\Debug\net9.0\DijkstraBeispiel.runtimeconfig.json
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\bin\Debug\net9.0\DijkstraBeispiel.dll
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\bin\Debug\net9.0\DijkstraBeispiel.pdb
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.AssemblyInfoInputs.cache
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.AssemblyInfo.cs
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.csproj.CoreCompileInputs.cache
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.dll
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\refint\DijkstraBeispiel.dll
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.pdb
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\DijkstraBeispiel.genruntimeconfig.cache
+C:\Users\schna\source\repos\Gomoku\DijkstraBeispiel\obj\Debug\net9.0\ref\DijkstraBeispiel.dll

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gomoku", "Gomoku.csproj", "{58A687C5-B48C-4439-9B9D-4715C1A3B930}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetworkLib2", "..\NetworkLib2\NetworkLib2.csproj", "{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GomokuServer", "..\GomokuServer\GomokuServer.csproj", "{832DF214-A5E9-4085-94CF-A01ABCC359E3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58A687C5-B48C-4439-9B9D-4715C1A3B930}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58A687C5-B48C-4439-9B9D-4715C1A3B930}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58A687C5-B48C-4439-9B9D-4715C1A3B930}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58A687C5-B48C-4439-9B9D-4715C1A3B930}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{832DF214-A5E9-4085-94CF-A01ABCC359E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{832DF214-A5E9-4085-94CF-A01ABCC359E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{832DF214-A5E9-4085-94CF-A01ABCC359E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{832DF214-A5E9-4085-94CF-A01ABCC359E3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0EDC23A5-46C5-4C88-8C88-449803DFBC3E}
+	EndGlobalSection
+EndGlobal

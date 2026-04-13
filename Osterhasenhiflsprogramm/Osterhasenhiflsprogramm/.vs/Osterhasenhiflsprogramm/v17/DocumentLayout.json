@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\osterhasendb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:osterhasendb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\personen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:personen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\stadtplan-wiener-neustadt.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:stadtplan-wiener-neustadt.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\personerstellen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:personerstellen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|c:\\users\\anwender\\downloads\\osterhasenhiflsprogramm\\osterhasenhiflsprogramm\\personerstellen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36D06890-2044-408B-9F98-83CD70034D28}|Osterhasenhiflsprogramm.csproj|solutionrelative:personerstellen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Stadtplan-Wiener-Neustadt.jpg",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Stadtplan-Wiener-Neustadt.jpg",
+              "RelativeDocumentMoniker": "Stadtplan-Wiener-Neustadt.jpg",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Stadtplan-Wiener-Neustadt.jpg",
+              "RelativeToolTip": "Stadtplan-Wiener-Neustadt.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-13T14:00:52.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OsterhasenDb.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\OsterhasenDb.cs",
+              "RelativeDocumentMoniker": "OsterhasenDb.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\OsterhasenDb.cs",
+              "RelativeToolTip": "OsterhasenDb.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:19:51.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAUwC0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:52:19.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Personen.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Personen.cs",
+              "RelativeDocumentMoniker": "Personen.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Personen.cs",
+              "RelativeToolTip": "Personen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:19:49.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-16T07:52:25.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Personerstellen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Personerstellen.xaml.cs",
+              "RelativeDocumentMoniker": "Personerstellen.xaml.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Personerstellen.xaml.cs",
+              "RelativeToolTip": "Personerstellen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:20:12.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Personerstellen.xaml",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Personerstellen.xaml",
+              "RelativeDocumentMoniker": "Personerstellen.xaml",
+              "ToolTip": "C:\\Users\\Anwender\\Downloads\\Osterhasenhiflsprogramm\\Osterhasenhiflsprogramm\\Personerstellen.xaml",
+              "RelativeToolTip": "Personerstellen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-16T07:59:20.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

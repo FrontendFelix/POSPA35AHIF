@@ -1,0 +1,45 @@
+﻿<UserControl x:Class="Gomoku.gamefield"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Gomoku"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <ListBox ItemsSource="{Binding fields}" Grid.Row="2">
+            <ListBox.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <UniformGrid></UniformGrid>
+                </ItemsPanelTemplate>
+            </ListBox.ItemsPanel>
+            <ListBox.ItemContainerStyle>
+                <Style TargetType="ListBoxItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    <Setter Property="VerticalContentAlignment" Value="Stretch"/>
+                </Style>
+            </ListBox.ItemContainerStyle>
+            <ListBox.ItemTemplate>
+                
+                <DataTemplate>
+                    
+                    <Border BorderThickness="1" BorderBrush="Black" Background='#CDAA7D'>
+                        <Ellipse x:Name="ellip" Fill="{Binding Value}" MouseLeftButtonDown="ellip_MouseLeftButtonDown"></Ellipse>
+                    </Border>
+                    
+                    <DataTemplate.Triggers>
+                        <DataTrigger Binding="{Binding Value}" Value="Own">
+                            <Setter TargetName="ellip" Property="Fill" Value="White" />
+                        </DataTrigger>
+                        <DataTrigger Binding="{Binding Value}" Value="Opp">
+                            <Setter TargetName="ellip" Property="Fill" Value="Black" />
+                        </DataTrigger>
+                        <DataTrigger Binding="{Binding Value}" Value="None">
+                            <Setter TargetName="ellip" Property="Fill" Value="Transparent" />
+                        </DataTrigger>
+                    </DataTemplate.Triggers>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</UserControl>

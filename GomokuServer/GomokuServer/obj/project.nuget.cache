@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "S2n6o/0RaN4=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Anwender\\Downloads\\GomokuServer\\GomokuServer\\GomokuServer.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Das Projekt \"C:\\Users\\Anwender\\Downloads\\GomokuServer\\NetworkLib2\\NetworkLib2.csproj\" wurde nicht gefunden. Stellen Sie sicher, dass der Projektverweis gültig und die Projektdatei vorhanden ist.",
+      "projectPath": "C:\\Users\\Anwender\\Downloads\\GomokuServer\\GomokuServer\\GomokuServer.csproj",
+      "filePath": "C:\\Users\\Anwender\\Downloads\\GomokuServer\\GomokuServer\\GomokuServer.csproj",
+      "libraryId": "C:\\Users\\Anwender\\Downloads\\GomokuServer\\NetworkLib2\\NetworkLib2.csproj",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

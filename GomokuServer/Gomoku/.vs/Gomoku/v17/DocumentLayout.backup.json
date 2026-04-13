@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\schna\\source\\repos\\Gomoku\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|c:\\users\\schna\\source\\repos\\gomoku\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|c:\\users\\schna\\source\\repos\\gomoku\\gamefield.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|solutionrelative:gamefield.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832DF214-A5E9-4085-94CF-A01ABCC359E3}|..\\GomokuServer\\GomokuServer.csproj|c:\\users\\schna\\source\\repos\\gomokuserver\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}|..\\NetworkLib2\\NetworkLib2.csproj|c:\\users\\schna\\source\\repos\\networklib2\\msg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832DF214-A5E9-4085-94CF-A01ABCC359E3}|..\\GomokuServer\\GomokuServer.csproj|c:\\users\\schna\\source\\repos\\gomokuserver\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|c:\\users\\schna\\source\\repos\\gomoku\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|c:\\users\\schna\\source\\repos\\gomoku\\gamefield.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|solutionrelative:gamefield.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|c:\\users\\schna\\source\\repos\\gomoku\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A687C5-B48C-4439-9B9D-4715C1A3B930}|Gomoku.csproj|solutionrelative:field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}|..\\NetworkLib2\\NetworkLib2.csproj|c:\\users\\schna\\source\\repos\\networklib2\\receiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B327AC5-A471-46F8-87F4-9382E5AF0CE9}|..\\NetworkLib2\\NetworkLib2.csproj|c:\\users\\schna\\source\\repos\\networklib2\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAiwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:36:41.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\GomokuServer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\GomokuServer\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\GomokuServer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\GomokuServer\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAA1wFMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T22:13:20.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "gamefield.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\gamefield.xaml.cs",
+              "RelativeDocumentMoniker": "gamefield.xaml.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\gamefield.xaml.cs",
+              "RelativeToolTip": "gamefield.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwDsAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:13:53.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MSG.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\NetworkLib2\\MSG.cs",
+              "RelativeDocumentMoniker": "..\\NetworkLib2\\MSG.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\NetworkLib2\\MSG.cs",
+              "RelativeToolTip": "..\\NetworkLib2\\MSG.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:43:27.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\GomokuServer\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\GomokuServer\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\GomokuServer\\MainWindow.xaml",
+              "RelativeToolTip": "..\\GomokuServer\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-16T23:57:20.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-16T20:36:44.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "gamefield.xaml",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\gamefield.xaml",
+              "RelativeDocumentMoniker": "gamefield.xaml",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\gamefield.xaml",
+              "RelativeToolTip": "gamefield.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-16T21:10:58.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Field.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\Field.cs",
+              "RelativeDocumentMoniker": "Field.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\Field.cs",
+              "RelativeToolTip": "Field.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:53:24.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Receiver.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\NetworkLib2\\Receiver.cs",
+              "RelativeDocumentMoniker": "NetworkLib2\\Receiver.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\NetworkLib2\\Receiver.cs",
+              "RelativeToolTip": "NetworkLib2\\Receiver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:43:30.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\schna\\source\\repos\\Gomoku\\NetworkLib2\\Class1.cs",
+              "RelativeDocumentMoniker": "NetworkLib2\\Class1.cs",
+              "ToolTip": "C:\\Users\\schna\\source\\repos\\Gomoku\\NetworkLib2\\Class1.cs",
+              "RelativeToolTip": "NetworkLib2\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:43:20.467Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

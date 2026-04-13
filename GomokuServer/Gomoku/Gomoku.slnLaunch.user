@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Neues Profil",
+    "Projects": [
+      {
+        "Path": "Gomoku.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\GomokuServer\\GomokuServer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
