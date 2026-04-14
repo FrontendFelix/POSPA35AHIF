@@ -1,0 +1,52 @@
+﻿<Window x:Class="OsterHulf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OsterHulf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0.85*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Canvas x:Name="Map" Grid.Column="0" MouseLeftButtonDown="Map_MouseLeftButtonDown">
+            <Canvas.Background>
+                <ImageBrush Stretch="Uniform" ImageSource="Stadtplan-Wiener-Neustadt.jpg" />
+                <!-- 
+            Es gibt die Optionen:
+            Uniform: Bild bleibt in der originalgröße, seitenabstände
+            Fill:Bild passt perfekt, wird aber verzerrt
+            UniformtoGrid: Bild füllt alles, nicht verzerrt, aber abgeschnitten
+            -->
+            </Canvas.Background>
+        </Canvas>
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="6*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*" ></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Button Grid.Row="3" Content="Person ertsellen" Click="perstellen_Click"></Button>
+            <Button Grid.Row="2"  Click="personenanzeigen_Click" Content="Personen anzeigen"></Button>
+            <Grid Grid.Row="4">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <Label Grid.Column="0" Content="Anzahl der Helfer:"></Label>
+                <TextBox Grid.Column="1" x:Name="helfertb"></TextBox>
+            </Grid>
+            <Button Grid.Row="5" Content="Helfer anzeigen" x:Name="helferanzeigen" Click="helferanzeigen_Click"></Button>
+            <Label Grid.Row="0" x:Name="Personlbl"></Label>
+            <Button Grid.Row="6" Content="Route anzeigen" x:Name="routeanzeigen" Click="routeanzeigen_Click"></Button>
+
+
+        </Grid>
+    </Grid>
+</Window>

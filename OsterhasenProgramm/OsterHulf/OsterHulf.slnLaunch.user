@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Neues Profil",
+    "Projects": [
+      {
+        "Path": "OsterHulf.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Server\\Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\bin\Debug\net8.0\NetworkLib.deps.json
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\bin\Debug\net8.0\NetworkLib.dll
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\bin\Debug\net8.0\NetworkLib.pdb
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\NetworkLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\NetworkLib.AssemblyInfoInputs.cache
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\NetworkLib.AssemblyInfo.cs
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\NetworkLib.csproj.CoreCompileInputs.cache
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\NetworkLib.dll
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\refint\NetworkLib.dll
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\NetworkLib.pdb
+C:\Users\Anwender\Desktop\HTL5AHIF\Brogrammen\OsterhasenProgramm\NetworkLib\obj\Debug\net8.0\ref\NetworkLib.dll

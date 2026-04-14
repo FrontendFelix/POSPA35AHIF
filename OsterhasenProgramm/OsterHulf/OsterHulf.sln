@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OsterHulf", "OsterHulf.csproj", "{C4E0BFD5-0932-43A3-88C3-47AED4A45EB1}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F4C068BB-342B-4E97-AA93-816200B397B6} = {F4C068BB-342B-4E97-AA93-816200B397B6}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "..\Server\Server.csproj", "{C403F682-4ADD-4C04-A1BE-98059EC6CFBA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F4C068BB-342B-4E97-AA93-816200B397B6} = {F4C068BB-342B-4E97-AA93-816200B397B6}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetworkLib", "..\NetworkLib\NetworkLib.csproj", "{F4C068BB-342B-4E97-AA93-816200B397B6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C4E0BFD5-0932-43A3-88C3-47AED4A45EB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4E0BFD5-0932-43A3-88C3-47AED4A45EB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4E0BFD5-0932-43A3-88C3-47AED4A45EB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4E0BFD5-0932-43A3-88C3-47AED4A45EB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C403F682-4ADD-4C04-A1BE-98059EC6CFBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C403F682-4ADD-4C04-A1BE-98059EC6CFBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C403F682-4ADD-4C04-A1BE-98059EC6CFBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C403F682-4ADD-4C04-A1BE-98059EC6CFBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4C068BB-342B-4E97-AA93-816200B397B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4C068BB-342B-4E97-AA93-816200B397B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4C068BB-342B-4E97-AA93-816200B397B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4C068BB-342B-4E97-AA93-816200B397B6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6391216C-3857-4F53-9F30-8602378C260B}
+	EndGlobalSection
+EndGlobal
